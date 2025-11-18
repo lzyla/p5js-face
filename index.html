@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wykrywanie Cech Twarzy - p5.js</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+        }
+
+        h1 {
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            margin-bottom: 20px;
+        }
+
+        #canvas-container {
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        #info {
+            background: rgba(255,255,255,0.9);
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+            max-width: 640px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        #info h3 {
+            margin-top: 0;
+            color: #667eea;
+        }
+
+        #status {
+            color: #666;
+            font-style: italic;
+        }
+
+        .feature-list {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .feature-list li {
+            margin: 5px 0;
+        }
+
+        .loading {
+            color: white;
+            font-size: 18px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎥 Wykrywanie Cech Twarzy</h1>
+
+    <div id="canvas-container"></div>
+
+    <div id="info">
+        <h3>Wykrywane cechy:</h3>
+        <ul class="feature-list">
+            <li>👁️ Oczy (otwarte/zamknięte)</li>
+            <li>👃 Nos</li>
+            <li>👄 Usta (otwarte/zamknięte)</li>
+            <li>🔄 Ruch głowy (rotacja)</li>
+            <li>📍 68 punktów charakterystycznych twarzy</li>
+            <li>😊 Wykrywanie emocji</li>
+        </ul>
+        <p id="status">Ładowanie modeli AI...</p>
+    </div>
+
+    <div class="loading" id="loading">Proszę czekać, ładowanie modeli może potrwać chwilę...</div>
+
+    <!-- p5.js library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+
+    <!-- face-api.js library -->
+    <script src="https://cdn.jsdelivr.net/npm/@vladmandic/face-api@1.7.12/dist/face-api.min.js"></script>
+
+    <!-- Main sketch -->
+    <script src="sketch.js"></script>
+</body>
+</html>

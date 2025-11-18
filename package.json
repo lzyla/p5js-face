@@ -1,0 +1,22 @@
+{
+  "name": "p5js-face-detection",
+  "version": "1.0.0",
+  "description": "Aplikacja do wykrywania cech twarzy za pomocą p5.js i face-api.js",
+  "main": "sketch.js",
+  "scripts": {
+    "start": "npx http-server -p 8080 -o"
+  },
+  "keywords": [
+    "p5.js",
+    "face-detection",
+    "face-api.js",
+    "computer-vision",
+    "facial-features",
+    "machine-learning"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
